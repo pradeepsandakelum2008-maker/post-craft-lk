@@ -1,0 +1,8 @@
+{
+  "name": "PostCraft Studio",
+  "description": "AI-assisted and manual social media graphic design platform with 100+ templates, full Canva-style canvas editor, Sinhala & English typography, brand kits, and high-resolution exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
